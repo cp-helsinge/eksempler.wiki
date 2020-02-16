@@ -12,4 +12,4 @@ Google
 NSA 
 * zdnet description: https://www.zdnet.com/article/python-programming-language-now-you-can-take-nsas-free-course-for-beginners/
 * link to pdf: https://nsa.sfo2.digitaloceanspaces.com/comp3321.pdf
-* link 2 I.A.: nsa.sfo2.digitaloceanspaces.com/comp3321.pdf
+* link 2 I.A.: https://archive.org/details/comp3321/page/n89/mode/2up/search/device
